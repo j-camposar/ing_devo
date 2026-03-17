@@ -1,0 +1,10 @@
+name: mi primer robot
+
+on: [push]
+
+jobs:
+  saludo: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: saludando
+        run: echo "hola mundo!"
